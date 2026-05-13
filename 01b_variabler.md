@@ -66,3 +66,20 @@ Lag to variabler, `num1` og `num2`, og gjør noen enkle berekninger med dem. Skr
 ---
 
 Disse oppgavene hjelper deg å forstå hvordan variabler fungerer i JavaScript. Husk at variabler er en av de viktigste delene av programmering, så det er viktig å øve på dem på riktig måte. Lykke til! 🚀
+
+
+
+
+---
+putt inn mitt:
+Hallo Verden <br>
+                        Lese: 
+                        <a href="https://ndla.no/nb/r/konseptutvikling-og-programmering-im-ikm-vg1/variabler/98f05eaef1">Variabler og konstanter</a>
+                        <a href="https://ndla.no/nb/r/konseptutvikling-og-programmering-im-ikm-vg1/datatyper/4418377786">DataTyper, konkatenering, template literals, operatorer</a>
+                        <a href="https://www.youtube.com/watch?v=adaq3X5ZN6g&list=PLJC9cL8YfNXo_CUCsG17Nr5e1Zv8jm9HW&index=2">Tilfeldige tall</a><br>
+                        
+                        <span class="bold">Oppgave:</span> datatyper <br>
+                        <span class="bold">Oppgave</span>: Gjennomfør <a href="https://v1.scrimba.com/playlist/pnnQQfk">Gløer Langslets Scrimba 1-3:</a><br>
+                        1. Intro<br>
+                        2. Variabler og konstanter<br>
+                        3. Tilfeldige tall <br>
