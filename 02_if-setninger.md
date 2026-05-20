@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til if-setninger i JavaScript
 

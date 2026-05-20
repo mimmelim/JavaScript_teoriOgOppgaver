@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til datatyper og lister i JavaScript
 

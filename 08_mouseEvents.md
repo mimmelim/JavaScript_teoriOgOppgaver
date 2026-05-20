@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til Mouse Events og Musekoordinater i JavaScript
 

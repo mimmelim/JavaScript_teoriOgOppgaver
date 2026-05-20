@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til løkker i JavaScript
 

@@ -1,3 +1,4 @@
+//omformulere!
 
 # Flere Selectors og Manipulering av CSS med JavaScript
 

@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til funksjoner i JavaScript
 

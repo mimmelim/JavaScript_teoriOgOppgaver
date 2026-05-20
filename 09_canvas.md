@@ -1,4 +1,4 @@
-denne er KI-generert. sjekk gjennom, ta bort mye og stram opp innholdet!
+// denne er KI-generert. sjekk gjennom, ta bort mye og stram opp innholdet!
 
 # JavaScript Canvas – En enkel introduksjon
 

@@ -1,3 +1,6 @@
+//omformulere!
+
+
 # Bonusoppgaver i JavaScript
 
 Her er tre bonusoppgaver du kan velge mellom, alle på omtrent samme vanskelighetsgrad som å lage en todo-list-app. Du kan velge hvilken oppgave du vil jobbe med, eller prøve deg på alle tre!

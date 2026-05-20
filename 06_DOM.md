@@ -1,3 +1,4 @@
+//omformulere!
 
 # Introduksjon til DOM og `getElementById` i JavaScript
 

@@ -1,4 +1,4 @@
-
+//omformulere!
 # Introduksjon til variabler i JavaScript
 I JavaScript (og i programmering generelt) bruker vi **variabler** for å lagre informasjon som vi kan bruke senere. Det kan være et tall, et ord eller andre typer data.
 
